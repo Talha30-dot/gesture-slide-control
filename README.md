@@ -1,4 +1,4 @@
-# Hand Tracking — Gerçek Zamanlı El ve Parmak Takibi
+# Gesture Slide Control — El hareketleriyle sunum kontrolü
 
 > **English** · Track up to two hands with a webcam and control slides on Windows. MediaPipe locates 21 landmarks per hand. Geometric rules classify finger positions, and four consecutive frames confirm a change by default.
 
@@ -82,7 +82,7 @@ Slayt kontrolü Windows'a klavye tuşu gönderir; komutun sunuma ulaşması içi
 ## Projenin dosyaları
 
 ```text
-hand-tracking/
+gesture-slide-control/
 ├── hand_tracking.py       # Ana uygulama
 ├── requirements.txt       # Python bağımlılıkları
 ├── .gitignore             # Sanal ortam ve model dosyalarını Git'ten hariç tutar
