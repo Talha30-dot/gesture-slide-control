@@ -1,5 +1,7 @@
 # Hand Tracking — Gerçek Zamanlı El ve Parmak Takibi
 
+> **English** · Track up to two hands with a webcam and control slides on Windows. MediaPipe locates 21 landmarks per hand. Geometric rules classify finger positions, and four consecutive frames confirm a change by default.
+
 Python, OpenCV ve MediaPipe kullanılarak geliştirilmiş, kameradan elin 21 referans noktasını tespit eden; parmakların açık/kapalı durumlarını ve açık parmak sayısını gösteren bir masaüstü uygulaması. Windows'ta el hareketleriyle slayt kontrolünü de destekler.
 
 ## Neler yapabiliyor?
